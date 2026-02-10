@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Serious</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'%3E%3Ctext y='50' x='50' text-anchor='middle' font-size='48'%3E%F0%9F%A7%9A%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-hearts" aria-hidden="true"></div>
+
+    <main class="page">
+      <section class="card" id="card">
+        <figure class="photo">
+          <img
+            id="front-photo"
+            src="https://valentines-ashy-pi.vercel.app/assets/valentine_penguin-DnqLtXk2.png"
+            alt="Our photo"
+            loading="lazy"
+          />
+        </figure>
+
+        <h1 class="title">Will you be my Valentine? 💘</h1>
+        <p class="subtitle">Take your time… but choose wisely! 💐</p>
+
+        <div class="buttons">
+          <button class="btn btn-yes" id="btn-yes" type="button">
+            Yes 💖
+          </button>
+          <button class="btn btn-no" id="btn-no" type="button">
+            No 🙅‍♀️
+          </button>
+        </div>
+
+       
+      </section>
+
+      <section class="card card-success" id="success-card" hidden>
+        <figure class="photo">
+          <img
+            id="yes-photo"
+            src="https://valentines-ashy-pi.vercel.app/assets/penguin-B-jkyz3C.jpg"
+            alt="Happy photo"
+            loading="lazy"
+          />
+        </figure>
+
+        <h1 class="title">I knew you’d say yes!</h1>
+        <p class="subtitle">And yet they say I got no rizz 🥰💐</p>
+        <button class="btn btn-ghost" id="btn-again" type="button">
+          Go back and press it again
+        </button>
+      </section>
+    </main>
+
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
